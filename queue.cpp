@@ -40,12 +40,13 @@ int main()
             break;
 
         case 2:
-            if (rear == -1 && front == -1)
+            if (front == -1 && rear == -1)
             {
                 cout << "the queue is empty" << endl;
             }
             else if (front == rear)
             {
+                cout << "the value deleted is " << arr[front] << endl;
                 front = rear = -1;
             }
             else
